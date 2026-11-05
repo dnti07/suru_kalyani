@@ -4,7 +4,7 @@ An independent, mobile-first field guide for students living around JIS College 
 
 ## Website
 
-https://varmad07.github.io/suru_kalyani/
+https://dnti07.github.io/suru_kalyani/
 
 Open `index.html` directly to use the guide locally. No framework, installation, build process or backend is required. Google Fonts are optional; Maps and source links need internet access. All editorial destination photos are embedded in the HTML.
 

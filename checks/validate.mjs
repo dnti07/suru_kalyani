@@ -6,7 +6,7 @@ const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
 for(const [,code] of scripts)new vm.Script(code);
 for(const property of ['og:title','og:type','og:url','og:image','og:image:alt'])assert.equal([...html.matchAll(new RegExp('property="'+property+'"','g'))].length,1,property);
 assert(html.includes('name="twitter:card" content="summary_large_image"'));
-assert(html.includes('https://varmad07.github.io/suru_kalyani/assets/share-banner.png'));
+assert(html.includes('https://dnti07.github.io/suru_kalyani/assets/share-banner.png'));
 const png=fs.readFileSync(new URL('../assets/share-banner.png',import.meta.url));
 assert.equal(png.toString('hex',0,8),'89504e470d0a1a0a');
 assert(html.includes('property="og:image:width" content="'+png.readUInt32BE(16)+'"'));

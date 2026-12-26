@@ -1,5 +1,7 @@
 # The Kalyani Adventure Guide
 
+**[How the code works](CODE_GUIDE.md)** · Follow a saved place through filtering, local storage and backup.
+
 An independent, mobile-first field guide for students living around JIS College of Engineering, Kalyani. This is not an official college website.
 
 ## Website
